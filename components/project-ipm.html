@@ -1,0 +1,181 @@
+<article
+  aria-labelledby="ipm-title"
+  class="md:col-span-2 overflow-hidden rounded-xl border border-gray-200 bg-white shadow-md transition-shadow hover:shadow-lg"
+>
+  <div class="grid items-center gap-6 p-5 sm:p-8 md:grid-cols-[1.1fr_1fr]">
+    <div>
+      <p class="mb-3 text-xs font-bold uppercase tracking-widest text-blue-700">
+        Featured project
+      </p>
+
+      <h3 id="ipm-title" class="text-2xl font-bold leading-tight text-gray-900">
+        Intech Pathway Manager (IPM)
+      </h3>
+
+      <p class="mt-2 text-sm font-medium text-gray-600">
+        Software &amp; Web Developer &middot; Intech Centre, London
+      </p>
+
+      <p class="mt-4 leading-relaxed text-gray-700">
+        I built a model-driven Power Apps application for Intech Centre staff to
+        manage each learner’s journey from application to enrolment and progress
+        reviews.
+      </p>
+
+      <p class="mt-3 leading-relaxed text-gray-700">
+        I designed the relationships between applicant, enrolment and learner
+        records in Dataverse. I used JavaScript to show staff only the fields
+        relevant to each learning aim and built Power Automate flows that turn
+        form submissions into applicant records, schedule Outlook appointments
+        and generate individual learning plans as PDFs.
+      </p>
+
+      <ul
+        class="mt-5 flex flex-wrap gap-2 text-sm text-blue-900"
+        aria-label="Technologies"
+      >
+        <li class="rounded bg-blue-50 px-2 py-1">Power Apps</li>
+
+        <li class="rounded bg-blue-50 px-2 py-1">JavaScript</li>
+
+        <li class="rounded bg-blue-50 px-2 py-1">Dataverse</li>
+
+        <li class="rounded bg-blue-50 px-2 py-1">Power Automate</li>
+
+        <li class="rounded bg-blue-50 px-2 py-1">SharePoint</li>
+      </ul>
+    </div>
+
+    <section
+      id="ipm-gallery"
+      aria-label="Intech Pathway Manager screenshots"
+      aria-roledescription="carousel"
+      class="min-w-0 overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm"
+    >
+      <div class="flex items-center justify-between border-b border-gray-200 bg-blue-50 pl-3 pr-1">
+        <div class="flex items-center gap-2">
+          <svg
+            aria-hidden="true"
+            class="h-4 w-4 text-gray-500"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <rect x="5" y="10" width="14" height="11" rx="2" />
+
+            <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+          </svg>
+
+          <span class="text-xs font-medium text-gray-600">
+            Internal staff application
+          </span>
+        </div>
+
+        <button
+          type="button"
+          class="ipm-control"
+          aria-label="Expand screenshot"
+          aria-haspopup="dialog"
+          data-expand
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" />
+          </svg>
+        </button>
+      </div>
+
+      <button
+        type="button"
+        class="ipm-preview relative grid aspect-[2/1] w-full cursor-zoom-in place-items-center bg-gray-50"
+        aria-haspopup="dialog"
+        data-expand
+      >
+        <img class="absolute h-full w-full object-contain" alt="" />
+        <span hidden class="px-4 text-sm text-gray-600" role="status">
+          Screenshot unavailable. Select another screenshot.
+        </span>
+      </button>
+
+      <div class="grid grid-cols-[1fr_auto] items-center gap-x-2 gap-y-1 border-t border-gray-200 px-4 pt-4">
+        <div class="grid font-semibold text-gray-900" data-titles></div>
+        <span class="rounded-full bg-blue-50 px-2 py-1 text-xs font-semibold tabular-nums text-blue-700" data-counter></span>
+        <div class="col-span-2 grid text-sm leading-relaxed text-gray-600" data-descriptions></div>
+      </div>
+
+      <div class="flex items-center justify-between px-2 py-2">
+        <button type="button" class="ipm-control" aria-label="Previous screenshot" data-step="-1">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path id="ipm-chevron" d="m15 5-7 7 7 7" />
+          </svg>
+        </button>
+        <div class="flex min-w-0 justify-center" role="group" aria-label="Choose a screenshot" data-dots></div>
+        <button type="button" class="ipm-control" aria-label="Next screenshot" data-step="1">
+          <svg aria-hidden="true" class="rotate-180" viewBox="0 0 24 24">
+            <use href="#ipm-chevron" />
+          </svg>
+        </button>
+      </div>
+      <p class="sr-only" role="status" aria-atomic="true" data-status></p>
+
+      <dialog aria-label="Enlarged IPM screenshots" class="ipm-lightbox">
+        <button type="button" class="ipm-control justify-self-end" aria-label="Close gallery" autofocus data-close>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="m6 6 12 12M18 6 6 18" />
+          </svg>
+        </button>
+        <span class="text-sm font-medium tabular-nums" data-counter></span>
+        <button type="button" class="ipm-control" aria-label="View at original size" aria-pressed="false" title="View at original size" data-zoom>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15 15 6 6M7 10h6" />
+            <path class="ipm-plus" d="M10 7v6" />
+          </svg>
+        </button>
+        <div class="ipm-stage flex">
+          <img class="m-auto max-h-full rounded-sm shadow-xl" alt="" />
+          <span hidden class="m-auto" role="status">Screenshot unavailable. Select another screenshot.</span>
+        </div>
+        <button type="button" class="ipm-control" aria-label="Previous screenshot" data-step="-1">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <use href="#ipm-chevron" />
+          </svg>
+        </button>
+        <button type="button" class="ipm-control" aria-label="Next screenshot" data-step="1">
+          <svg aria-hidden="true" class="rotate-180" viewBox="0 0 24 24">
+            <use href="#ipm-chevron" />
+          </svg>
+        </button>
+        <h4 class="font-semibold sm:text-lg" data-title></h4>
+        <p class="max-w-3xl text-sm text-gray-200" data-description></p>
+        <p class="sr-only" role="status" aria-atomic="true" data-status></p>
+      </dialog>
+    </section>
+  </div>
+
+  <details class="group border-t border-gray-200">
+    <summary
+      class="flex cursor-pointer list-none items-center justify-between gap-3 px-5 py-4 font-semibold text-blue-700 hover:bg-blue-50 focus-visible:outline-blue-700 focus-visible:outline-offset-[-3px] sm:px-8 [&::-webkit-details-marker]:hidden"
+    >
+      How I replaced 28 upload workflows with one
+
+      <svg
+        aria-hidden="true"
+        class="h-5 w-5 shrink-0 motion-safe:transition-transform group-open:rotate-180"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <path d="m6 9 6 6 6-6" />
+      </svg>
+    </summary>
+
+    <p class="px-5 pb-6 leading-relaxed text-gray-700 sm:px-8">
+      Staff choose a document type and upload the file. A single Power Automate
+      flow uses that choice to find the right SharePoint folder. I configured
+      Dataverse to track each upload’s status while keeping the files in
+      SharePoint.
+    </p>
+  </details>
+</article>

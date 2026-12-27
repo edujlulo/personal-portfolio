@@ -1,0 +1,196 @@
+#ipm-gallery button:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: -3px;
+}
+
+@media (hover: hover) {
+  .ipm-preview:hover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    box-shadow: inset 0 0 0 2px #60a5fa;
+    background: rgb(37 99 235 / 4%);
+  }
+}
+
+#ipm-gallery .ipm-preview:focus-visible {
+  outline-offset: 0;
+}
+
+.ipm-preview,
+[data-zoom][aria-pressed="false"] + .ipm-stage {
+  touch-action: pan-y pinch-zoom;
+}
+
+.ipm-control,
+#ipm-gallery [data-dots] button {
+  display: grid;
+  place-items: center;
+  height: 44px;
+  border-radius: 9999px;
+}
+
+.ipm-control {
+  flex: 0 0 44px;
+  width: 44px;
+  color: #1d4ed8;
+}
+
+.ipm-control:disabled {
+  visibility: hidden;
+}
+
+.ipm-control:hover {
+  background: #dbeafe;
+}
+
+.ipm-control svg {
+  width: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+#ipm-gallery [data-dots] button {
+  width: 24px;
+}
+
+#ipm-gallery [data-dots] button::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #cbd5e1;
+}
+
+#ipm-gallery [data-dots] button:is(:hover, [aria-current="true"])::before {
+  background: #2563eb;
+}
+
+html:has(.ipm-lightbox[open]) {
+  overflow: hidden;
+}
+
+html:has(.ipm-lightbox[open].ipm-has-scrollbar) {
+  scrollbar-gutter: stable;
+}
+
+.ipm-lightbox {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  padding: 8px 10px 16px;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  background: transparent;
+  color: white;
+  text-align: center;
+  grid-template:
+    "count .     close" 44px
+    "stage stage stage" minmax(100px, 1fr)
+    "prev  title next"  auto
+    "desc  desc  desc"  auto / 44px minmax(0, 1fr) 44px;
+  place-items: center;
+  gap: 6px;
+  overscroll-behavior: contain;
+}
+
+.ipm-lightbox[open] {
+  display: grid;
+}
+
+.ipm-lightbox::backdrop {
+  background: rgb(3 10 26 / 93%);
+  backdrop-filter: blur(5px);
+}
+
+.ipm-lightbox .ipm-control {
+  background: rgb(255 255 255 / 10%);
+  color: white;
+}
+
+.ipm-lightbox .ipm-control:hover {
+  background: rgb(255 255 255 / 22%);
+}
+
+#ipm-gallery .ipm-lightbox button:focus-visible {
+  outline-color: white;
+}
+
+.ipm-lightbox [data-close] { grid-area: close; }
+.ipm-lightbox [data-zoom] { grid-area: 1 / 2; justify-self: end; }
+.ipm-lightbox [data-counter] { grid-area: count; }
+.ipm-lightbox [data-step="-1"] { grid-area: prev; }
+.ipm-lightbox [data-step="1"] { grid-area: next; }
+.ipm-lightbox [data-title] { grid-area: title; }
+.ipm-lightbox [data-description] { grid-area: desc; text-wrap: balance; }
+
+.ipm-stage {
+  grid-area: stage;
+  place-self: stretch;
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+}
+
+.ipm-stage img {
+  flex: none;
+  cursor: zoom-in;
+}
+
+[data-zoom]:disabled + .ipm-stage img {
+  cursor: default;
+}
+
+[data-zoom][aria-pressed="true"] .ipm-plus {
+  display: none;
+}
+
+[data-zoom][aria-pressed="true"] + .ipm-stage img {
+  max-width: none;
+  max-height: none;
+  cursor: zoom-out;
+}
+
+@media (min-width: 640px), (orientation: landscape) {
+  .ipm-lightbox {
+    padding: 12px;
+    grid-template:
+      "count stage close" 44px
+      "prev  stage next"  minmax(44px, 1fr)
+      ".     stage . "    44px
+      ".     title . "    auto
+      ".     desc  . "    auto / 44px minmax(0, 1fr) 44px;
+    column-gap: 12px;
+  }
+
+  .ipm-lightbox [data-zoom] {
+    grid-area: 3 / 3;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ipm-lightbox,
+  .ipm-lightbox::backdrop {
+    opacity: 0;
+    transition: opacity 220ms, display 220ms allow-discrete, overlay 220ms allow-discrete;
+  }
+
+  .ipm-lightbox[open],
+  .ipm-lightbox[open]::backdrop {
+    opacity: 1;
+  }
+
+  @starting-style {
+    .ipm-lightbox[open],
+    .ipm-lightbox[open]::backdrop {
+      opacity: 0;
+    }
+  }
+}

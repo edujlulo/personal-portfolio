@@ -7,6 +7,7 @@ async function loadSideProject(path) {
     }
 
     const html = await response.text();
+
     document
       .getElementById("side-projects-container")
       .insertAdjacentHTML("beforeend", html);
@@ -15,10 +16,8 @@ async function loadSideProject(path) {
   }
 }
 
-async function initProjects() {
+async function initSideProjects() {
   await loadSideProject("components/project-task-manager.html");
-  await loadSideProject("components/project-currency-converter.html");
-  await loadSideProject("components/project-rock-paper-scissors.html");
 }
 
-document.addEventListener("DOMContentLoaded", initProjects);
+document.addEventListener("DOMContentLoaded", initSideProjects);

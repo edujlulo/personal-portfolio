@@ -1,88 +1,78 @@
-# 🎨 Eduardo Lulo - Front-End Developer Portfolio
+# Eduardo Javier Lulo | Software & Web Developer
 
-Welcome to my **personal portfolio**! This repository showcases my work as a **Junior Front-End Developer**, highlighting projects built with **HTML, CSS, Tailwind CSS, JavaScript, and React**.
+Croydon, London · Eligible to work in the UK · English and Spanish
 
-🔗 Live Portfolio: [eduardo-lulo-portfolio.netlify.app](https://eduardo-lulo-portfolio.netlify.app/)
+[View portfolio](https://eduardo-lulo-portfolio.netlify.app/) · [Read my CV](./CV%20-%20Eduardo%20Lulo.pdf) · [LinkedIn](https://www.linkedin.com/in/eduardo-lulo/) · [GitHub](https://github.com/edujlulo)
 
----
+I build full-stack web applications with React, Next.js and TypeScript, and internal business applications with Microsoft Power Platform. My work includes a learner management system for a London training provider and a reporting app used by veterinary sonographers.
 
-## 👋 About Me
+I’m looking for a junior software or web development role. I’m also interested in opportunities in QA, application support and web administration.
 
-Hi! I'm **Eduardo Lulo**, a passionate **Front-End Developer** based in London. I enjoy creating **clean, modern, and responsive interfaces** while continuously improving my skills through real projects.
+## Selected projects
 
-I am focused on **delivering user-friendly web experiences** and bringing designs to life using the latest web technologies.
+### Intech Pathway Manager (IPM)
 
----
+**Intech Centre, London · Software & Web Developer**
 
-## 🛠 Skills
+I built a model-driven Power Apps application to help staff manage course applications, enrolments and learner progress reviews.
 
-**Languages & Frameworks**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)  
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)  
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)  
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+- Designed the Dataverse tables and relationships that connect applicants, enrolments and learners.
+- Customised forms with JavaScript so staff see the fields relevant to each learning aim.
+- Automated appointment scheduling in Outlook and generated enrolment forms, individual learning plans and progress review PDFs from learner records.
 
-**Tools & Workflow**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)  
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)  
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+**One upload workflow for 28 document types**
 
-- Responsive & mobile-first design
-- Debugging & developer tools
-- Clean, semantic HTML and reusable CSS
+I replaced 28 separate upload workflows with one configurable Power Automate flow. Staff select a document type, and the flow routes the file to the correct SharePoint folder. Dataverse tracks the upload status without storing a second copy of the file.
 
----
+I tested all 28 document types and verified the destination folder for each one.
 
-## ⚡ Workflow
+_IPM is an internal application. Access to the app and its source code is restricted to authorised users._
 
-1. **Plan & Design:** Wireframes or mockups based on project requirements.
-2. **Develop:** Build interfaces with **HTML, CSS, Tailwind, JavaScript**, and **React** when needed.
-3. **Test:** Ensure responsiveness, usability, and cross-browser compatibility.
-4. **Deploy:** Publish live demos on **Netlify** and provide source code links.
-5. **Iterate:** Continuously improve UI and code quality.
+### EchoSoft – Veterinary Ultrasound Reporting
 
----
+**React · Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL**
 
-## 📂 Projects
+I built and maintained a web application that veterinary sonographers use to manage consultations, store ultrasound images and produce clinical reports.
 
-### 1. Task Manager
+- Created reusable templates for recording findings by organ and exporting completed reports as PDFs.
+- Built responsive interfaces for desktop and mobile, with Supabase authentication and image storage.
+- Tested new features and fixed issues reported by veterinary staff.
 
-- **React-based** task management app to create, edit, and delete tasks.
-- Built with **React, HTML, CSS, JavaScript**
-- 🔗 [Live Demo](https://task-manager-eduardo.netlify.app/) | 💻 [Code](TU_LINK_GITHUB_TASK_MANAGER)
+[View EchoSoft](https://eco-soft-web.vercel.app/en) · [Source code](https://github.com/edujlulo/echo-soft)
 
-### 2. Real-Time Currency Converter
+### Sami Vet – Veterinary Clinic Management
 
-- Converts currencies **in real-time** using an external API.
-- Features **dynamic exchange rates, input synchronization, and error handling**.
-- Built with **HTML, CSS, JavaScript** (no frameworks)
-- 🔗 [Live Demo](https://currency-converter-eduardo.netlify.app/) | 💻 [Code](TU_LINK_GITHUB_CURRENCY)
+**React · Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL**
 
-### 3. Basic Calculator
+I built Sami Vet to help clinic staff find a pet’s medical history, review previous visits and track vaccinations.
 
-- Simple web app for **basic arithmetic operations**.
-- Built with **HTML, CSS, JavaScript**
-- 🔗 [Live Demo](https://basic-calculator-eduardo.netlify.app/) | 💻 [Code](TU_LINK_GITHUB_CALCULATOR)
+- Modelled the relationships between owners, pets and visits in PostgreSQL.
+- Built reusable React components and defined TypeScript types for clinic records.
 
-### 4. Rock Paper Scissors Game
+[View Sami Vet](https://sami-vet.netlify.app/) · [Source code](https://github.com/edujlulo/sami-vet)
 
-- Interactive **Rock Paper Scissors** game.
-- Built with **React, HTML, CSS, JavaScript**
-- 🔗 [Live Demo](https://rock-paper-scissors-eduardo.netlify.app/) | 💻 [Code](TU_LINK_GITHUB_RPS)
+## Early work
 
----
+### Task Manager
 
-## 📫 Contact Me
+I built this project while learning React to practise state management, hooks and controlled inputs. Users can create and edit tasks, filter by completion status and sort by date. Tasks persist across browser sessions using `localStorage`.
 
-- **GitHub:** [edujlulo](https://github.com/edujlulo)
-- **LinkedIn:** [Eduardo Lulo](https://linkedin.com/in/eduardo-lulo)
-- **CV:** [View PDF](./CV%20Eduardo%20Lulo.pdf) | [Download PDF](./CV%20Eduardo%20Lulo.pdf)
+[View Task Manager](https://task-manager-eduardo.netlify.app/) · [Source code](https://github.com/edujlulo/task-manager)
 
----
+## About this repository
 
-## 🌐 Live Portfolio
+This repository contains the source code for my portfolio website. I built it with HTML, Tailwind CSS and JavaScript, and deployed it on Netlify. The site loads individual project cards from HTML files in the `components` directory.
 
-Check out my live portfolio here: [eduardo-lulo-portfolio.netlify.app](https://eduardo-lulo-portfolio.netlify.app/)
+### Run locally
 
----
+From the repository root, start a local HTTP server with Python 3.
+
+```bash
+python3 -m http.server 8000
+```
+
+Open [localhost:8000](http://localhost:8000/) in your browser. The site uses `fetch()` to load the project cards, so serve it over HTTP instead of opening `index.html` directly.
+
+## Get in touch
+
+If you’re hiring or would like to discuss a project, [message me on LinkedIn](https://www.linkedin.com/in/eduardo-lulo/).
